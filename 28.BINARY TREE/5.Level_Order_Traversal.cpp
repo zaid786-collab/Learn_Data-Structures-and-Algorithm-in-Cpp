@@ -34,7 +34,6 @@ void levelorder(Node* root) {
     }
     queue<Node*> Q;
     Q.push(root);
-
     Q.push(NULL);
 
 
