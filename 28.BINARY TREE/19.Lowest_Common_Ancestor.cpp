@@ -65,12 +65,13 @@ int LCA(Node* root, int n1, int n2) {
     rootpath(root,n2,path2);
 
     int lca = -1;
-    for(int i=0,j=0;i<path1.size() && j<path2.size(); i++,j++) {
-        if(path1[i] != path2[j]) {
+    int n = path1.size();
+    for(int i=0;i<n;i++) {
+        if(path1[i] != path2[i]) {
             return lca;
         }
 
-        lca = path2[j];
+        lca = path2[i];
     }
 
     return lca;
